@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLux Template Documentation</title>
+    <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+    <div class="docs-container">
+        <aside class="docs-sidebar">
+            <h2>📚 Documentation</h2>
+            <nav class="docs-nav">
+                <a href="#getting-started" class="nav-link active">Getting Started</a>
+                <a href="#structure" class="nav-link">Template Structure</a>
+                <a href="#customization" class="nav-link">Customization</a>
+                <a href="#javascript" class="nav-link">JavaScript Features</a>
+                <a href="#forms" class="nav-link">Form Integration</a>
+                <a href="#deployment" class="nav-link">Deployment</a>
+                <a href="#support" class="nav-link">Support</a>
+            </nav>
+        </aside>
+
+        <main class="docs-content">
+            <header class="docs-header">
+                <h1>✈️ WanderLux Template Documentation</h1>
+                <p>Complete guide to customizing and deploying your travel booking website</p>
+            </header>
+
+            <!-- Getting Started -->
+            <section id="getting-started" class="docs-section">
+                <h2>Getting Started</h2>
+                <p>Welcome to the WanderLux Travel Booking Template! This documentation will guide you through setup, customization, and deployment.</p>
+                
+                <h3>What's Included</h3>
+                <ul>
+                    <li><strong>6 HTML Pages:</strong> Home, About, Services, Blog, Blog Single, Contact</li>
+                    <li><strong>Pure CSS Styling:</strong> No frameworks, easy to customize</li>
+                    <li><strong>Vanilla JavaScript:</strong> Lightweight and fast</li>
+                    <li><strong>Responsive Design:</strong> Mobile, tablet, and desktop optimized</li>
+                    <li><strong>Interactive Features:</strong> Booking widget, destination filters, smooth animations</li>
+                </ul>
+
+                <h3>Quick Start</h3>
+                <div class="code-block">
+                    <pre>
+1. Extract the template files to your project folder
+2. Open main-files/index.html in your browser
+3. Start customizing the content and styles
+4. Deploy to your hosting provider
+                    </pre>
+                </div>
+
+                <div class="alert alert-info">
+                    <strong>💡 Pro Tip:</strong> Use a local server (like VS Code Live Server) for better development experience.
+                </div>
+            </section>
+
+            <!-- Template Structure -->
+            <section id="structure" class="docs-section">
+                <h2>Template Structure</h2>
+                <p>Understanding the file organization will help you navigate and customize efficiently.</p>
+
+                <h3>File Structure</h3>
+                <div class="code-block">
+                    <pre>
+wanderlux-template/
+├── main-files/
+│   ├── index.html          (Homepage with booking widget)
+│   ├── about.html          (Company information)
+│   ├── services.html       (Tour packages)
+│   ├── blog.html           (Destinations listing with filters)
+│   ├── blog-single.html    (Single destination detail)
+│   └── contact.html        (Contact form)
+├── assets/
+│   ├── css/
+│   │   ├── style.css       (Main stylesheet)
+│   │   └── responsive.css  (Mobile/tablet styles)
+│   └── js/
+│       └── main.js         (All JavaScript functionality)
+└── documentation/
+    ├── index.html          (This documentation)
+    └── assets/
+        ├── css/
+        │   └── docs.css
+        └── js/
+            └── docs.js
+                    </pre>
+                </div>
+
+                <h3>Page Breakdown</h3>
+                <table class="docs-table">
+                    <thead>
+                        <tr>
+                            <th>Page</th>
+                            <th>Purpose</th>
+                            <th>Key Features</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>index.html</strong></td>
+                            <td>Homepage</td>
+                            <td>Hero section, booking widget with tabs, top destinations, exclusive deals, reviews</td>
+                        </tr>
+                        <tr>
+                            <td><strong>about.html</strong></td>
+                            <td>Company info</td>
+                            <td>Mission/vision, core values, team members, statistics</td>
+                        </tr>
+                        <tr>
+                            <td><strong>services.html</strong></td>
+                            <td>Tour packages</td>
+                            <td>Package cards with pricing, features, booking steps</td>
+                        </tr>
+                        <tr>
+                            <td><strong>blog.html</strong></td>
+                            <td>Destinations</td>
+                            <td>Filterable destination cards (Beach/Mountain/City/Adventure)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>blog-single.html</strong></td>
+                            <td>Destination detail</td>
+                            <td>Full article with sidebar, related posts, newsletter signup</td>
+                        </tr>
+                        <tr>
+                            <td><strong>contact.html</strong></td>
+                            <td>Inquiry form</td>
+                            <td>Contact details, inquiry form, map placeholder</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Customization -->
+            <section id="customization" class="docs-section">
+                <h2>Customization</h2>
+                <p>Make the template your own by customizing colors, fonts, content, and images.</p>
+
+                <h3>Changing Colors</h3>
+                <p>All colors are defined as CSS variables at the top of <code>assets/css/style.css</code>:</p>
+                <div class="code-block">
+                    <pre>
+:root {
+    --primary-color: #00A8CC;      /* Main brand color (blue) */
+    --secondary-color: #FF6B35;    /* Accent color (orange) */
+    --accent-color: #F7B801;       /* Highlight color (yellow) */
+    --dark-color: #1A2238;         /* Dark text/backgrounds */
+    --light-color: #F4F4F4;        /* Light backgrounds */
+    --white: #FFFFFF;
+    --text-color: #333333;
+    --text-light: #666666;
+}
+                    </pre>
+                </div>
+                <p><strong>To change colors:</strong> Simply update these values to match your brand. The entire site will automatically update.</p>
+
+                <h3>Changing Fonts</h3>
+                <p>The template uses Google Fonts (Poppins and Playfair Display). To change fonts:</p>
+                <ol>
+                    <li>Visit <a href="https://fonts.google.com" target="_blank">Google Fonts</a></li>
+                    <li>Select your preferred fonts</li>
+                    <li>Replace the font link in the <code>&lt;head&gt;</code> section of each HTML file</li>
+                    <li>Update the <code>font-family</code> properties in <code>style.css</code></li>
+                </ol>
+
+                <div class="code-block">
+                    <pre>
+/* Example: Change body font */
+body {
+    font-family: 'Your Font Name', sans-serif;
+}
+
+/* Example: Change heading font */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Your Heading Font', serif;
+}
+                    </pre>
+                </div>
+
+                <h3>Replacing Images</h3>
+                <p>The template uses placeholder images from Unsplash. To use your own images:</p>
+                <ol>
+                    <li>Prepare your images (recommended: optimize for web, use modern formats like WebP)</li>
+                    <li>Create an <code>assets/images/</code> folder</li>
+                    <li>Upload your images to this folder</li>
+                    <li>Find and replace image URLs in HTML files</li>
+                </ol>
+
+                <div class="code-block">
+                    <pre>
+&lt;!-- Replace this: --&gt;
+&lt;img src="https://images.unsplash.com/..." alt="Description"&gt;
+
+&lt;!-- With this: --&gt;
+&lt;img src="../assets/images/your-image.jpg" alt="Description"&gt;
+                    </pre>
+                </div>
+
+                <div class="alert alert-warning">
+                    <strong>⚠️ Important:</strong> Always use descriptive alt text for images to improve accessibility and SEO.
+                </div>
+
+                <h3>Updating Content</h3>
+                <p>To customize text content:</p>
+                <ul>
+                    <li>Open the relevant HTML file in a text editor</li>
+                    <li>Locate the section you want to edit</li>
+                    <li>Replace placeholder text with your own content</li>
+                    <li>Save and refresh your browser to see changes</li>
+                </ul>
+
+                <h3>CSS Customization Tips</h3>
+                <ul>
+                    <li><strong>Spacing:</strong> Adjust padding/margin values to control whitespace</li>
+                    <li><strong>Button Styles:</strong> Modify <code>.btn-primary</code>, <code>.btn-secondary</code>, <code>.btn-cta</code> classes</li>
+                    <li><strong>Card Shadows:</strong> Change <code>--shadow</code> and <code>--shadow-lg</code> variables</li>
+                    <li><strong>Border Radius:</strong> Search for <code>border-radius</code> to adjust roundness</li>
+                    <li><strong>Animations:</strong> Modify transition and animation durations for faster/slower effects</li>
+                </ul>
+            </section>
+
+            <!-- JavaScript Features -->
+            <section id="javascript" class="docs-section">
+                <h2>JavaScript Features</h2>
+                <p>All interactive features are powered by vanilla JavaScript in <code>assets/js/main.js</code>.</p>
+
+                <h3>1. Mobile Navigation Toggle</h3>
+                <p>Hamburger menu that shows/hides navigation on mobile devices.</p>
+                <div class="code-block">
+                    <pre>
+// Automatically handles:
+- Clicking hamburger icon to open menu
+- Clicking outside to close menu
+- Clicking nav links to close menu
+                    </pre>
+                </div>
+
+                <h3>2. Booking Widget Tabs</h3>
+                <p>Multi-tab booking widget (Hotels/Flights/Tours) on the homepage.</p>
+                <div class="code-block">
+                    <pre>
+// Features:
+- Tab switching with smooth fade animation
+- Active state management
+- Supports unlimited tabs
+                    </pre>
+                </div>
+
+                <h3>3. Destination Filter (Blog Page)</h3>
+                <p>Filter destinations by category (All/Beach/Mountain/City/Adventure).</p>
+                <div class="code-block">
+                    <pre>
+// How it works:
+- Reads data-category attribute from each card
+- Shows/hides cards based on selected filter
+- Smooth fade in/out animation
+- "All" button shows all destinations
+                    </pre>
+                </div>
+
+                <h3>4. Scroll Animations</h3>
+                <p>Cards and sections fade in as you scroll down the page.</p>
+                <div class="code-block">
+                    <pre>
+// Animated elements:
+- Destination cards
+- Package cards
+- Review cards
+- Blog cards
+- Step items
+                    </pre>
+                </div>
+
+                <h3>5. Smooth Scroll</h3>
+                <p>CTA buttons smoothly scroll to contact form when on the contact page.</p>
+
+                <h3>6. Form Handlers</h3>
+                <p>Prevents default form submission and displays confirmation messages.</p>
+
+                <div class="alert alert-info">
+                    <strong>💡 Note:</strong> Form handling is currently client-side only. See the Forms section below for backend integration.
+                </div>
+
+                <h3>Customizing JavaScript</h3>
+                <p>The code is well-commented and organized. To modify behavior:</p>
+                <ol>
+                    <li>Open <code>assets/js/main.js</code></li>
+                    <li>Find the relevant section (clearly labeled with comments)</li>
+                    <li>Adjust values or logic as needed</li>
+                    <li>Test thoroughly in all browsers</li>
+                </ol>
+            </section>
+
+            <!-- Forms Integration -->
+            <section id="forms" class="docs-section">
+                <h2>Form Integration</h2>
+                <p>The template includes contact and inquiry forms, but they require backend integration to actually send emails.</p>
+
+                <div class="alert alert-warning">
+                    <strong>⚠️ Important:</strong> Pure HTML/CSS/JS cannot send emails directly. You must use a backend service or server-side script.
+                </div>
+
+                <h3>Option 1: Formspree (Easiest)</h3>
+                <p>Formspree is a free service that handles form submissions without backend code.</p>
+                <ol>
+                    <li>Visit <a href="https://formspree.io" target="_blank">Formspree.io</a> and sign up</li>
+                    <li>Create a new form and get your unique endpoint URL</li>
+                    <li>Update your form's action attribute:</li>
+                </ol>
+                <div class="code-block">
+                    <pre>
+&lt;form action="https://formspree.io/f/YOUR_FORM_ID" method="POST"&gt;
+    &lt;input type="text" name="name" required&gt;
+    &lt;input type="email" name="email" required&gt;
+    &lt;textarea name="message" required&gt;&lt;/textarea&gt;
+    &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;
+                    </pre>
+                </div>
+
+                <h3>Option 2: Netlify Forms</h3>
+                <p>If deploying to Netlify, you can use their built-in form handling.</p>
+                <ol>
+                    <li>Add <code>data-netlify="true"</code> to your form tag</li>
+                    <li>Deploy to Netlify</li>
+                    <li>Form submissions appear in your Netlify dashboard</li>
+                </ol>
+                <div class="code-block">
+                    <pre>
+&lt;form data-netlify="true" name="contact"&gt;
+    &lt;!-- Your form fields --&gt;
+&lt;/form&gt;
+                    </pre>
+                </div>
+
+                <h3>Option 3: Custom Backend</h3>
+                <p>For full control, create a backend endpoint using PHP, Node.js, Python, etc.</p>
+                <div class="code-block">
+                    <pre>
+// Example: PHP Backend (contact-handler.php)
+&lt;?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $name = htmlspecialchars($_POST['name']);
+    $email = htmlspecialchars($_POST['email']);
+    $message = htmlspecialchars($_POST['message']);
+    
+    $to = "your-email@example.com";
+    $subject = "New Contact Form Submission";
+    $body = "Name: $name\nEmail: $email\nMessage: $message";
+    
+    mail($to, $subject, $body);
+    
+    header("Location: thank-you.html");
+}
+?&gt;
+                    </pre>
+                </div>
+
+                <p>Then update your form:</p>
+                <div class="code-block">
+                    <pre>
+&lt;form action="contact-handler.php" method="POST"&gt;
+    &lt;!-- Your form fields --&gt;
+&lt;/form&gt;
+                    </pre>
+                </div>
+
+                <h3>Option 4: Email Services</h3>
+                <p>Services like SendGrid, Mailgun, or Amazon SES provide APIs for sending emails:</p>
+                <ul>
+                    <li><strong>SendGrid:</strong> Free tier includes 100 emails/day</li>
+                    <li><strong>Mailgun:</strong> 5,000 free emails for 3 months</li>
+                    <li><strong>Amazon SES:</strong> Pay-as-you-go pricing</li>
+                </ul>
+
+                <div class="alert alert-info">
+                    <strong>💡 Recommendation:</strong> For beginners, start with Formspree. For production websites, use Netlify Forms or a custom backend.
+                </div>
+            </section>
+
+            <!-- Deployment -->
+            <section id="deployment" class="docs-section">
+                <h2>Deployment</h2>
+                <p>Deploy your website to make it accessible on the internet.</p>
+
+                <h3>Free Hosting Options</h3>
+
+                <h4>1. Netlify (Recommended)</h4>
+                <ul>
+                    <li>✅ Free tier with generous limits</li>
+                    <li>✅ Automatic HTTPS</li>
+                    <li>✅ Built-in form handling</li>
+                    <li>✅ Continuous deployment from Git</li>
+                </ul>
+                <p><strong>Steps:</strong></p>
+                <ol>
+                    <li>Create account at <a href="https://www.netlify.com" target="_blank">netlify.com</a></li>
+                    <li>Drag and drop your project folder</li>
+                    <li>Get instant live URL</li>
+                    <li>Optional: Connect custom domain</li>
+                </ol>
+
+                <h4>2. Vercel</h4>
+                <ul>
+                    <li>✅ Lightning-fast CDN</li>
+                    <li>✅ Free SSL certificates</li>
+                    <li>✅ Git integration</li>
+                </ul>
+
+                <h4>3. GitHub Pages</h4>
+                <ul>
+                    <li>✅ Free for public repositories</li>
+                    <li>✅ Easy Git workflow</li>
+                    <li>❌ No server-side code support</li>
+                </ul>
+
+                <h4>4. Traditional Web Hosting</h4>
+                <p>Services like Bluehost, SiteGround, HostGator:</p>
+                <ol>
+                    <li>Purchase hosting plan</li>
+                    <li>Upload files via FTP/cPanel</li>
+                    <li>Configure domain settings</li>
+                </ol>
+
+                <h3>Pre-Deployment Checklist</h3>
+                <ul class="checklist">
+                    <li>✓ Replace all placeholder content</li>
+                    <li>✓ Update images with your own</li>
+                    <li>✓ Test all links and navigation</li>
+                    <li>✓ Verify forms work (if backend integrated)</li>
+                    <li>✓ Test on mobile devices</li>
+                    <li>✓ Update meta tags for SEO</li>
+                    <li>✓ Add favicon</li>
+                    <li>✓ Check browser compatibility</li>
+                    <li>✓ Optimize images for faster loading</li>
+                    <li>✓ Update Privacy Policy and Terms links</li>
+                </ul>
+
+                <h3>SEO Optimization</h3>
+                <p>Add these meta tags to each HTML page's <code>&lt;head&gt;</code> section:</p>
+                <div class="code-block">
+                    <pre>
+&lt;meta name="description" content="Your page description (150-160 characters)"&gt;
+&lt;meta name="keywords" content="travel, booking, tours, vacation"&gt;
+&lt;meta property="og:title" content="Your Page Title"&gt;
+&lt;meta property="og:description" content="Your description"&gt;
+&lt;meta property="og:image" content="https://yoursite.com/image.jpg"&gt;
+&lt;meta property="og:url" content="https://yoursite.com"&gt;
+&lt;meta name="twitter:card" content="summary_large_image"&gt;
+                    </pre>
+                </div>
+            </section>
+
+            <!-- Support -->
+            <section id="support" class="docs-section">
+                <h2>Support & Resources</h2>
+
+                <h3>Browser Compatibility</h3>
+                <p>This template is tested and works on:</p>
+                <ul>
+                    <li>✅ Chrome (latest)</li>
+                    <li>✅ Firefox (latest)</li>
+                    <li>✅ Safari (latest)</li>
+                    <li>✅ Edge (latest)</li>
+                    <li>✅ Mobile browsers (iOS Safari, Chrome Mobile)</li>
+                </ul>
+
+                <h3>Performance Tips</h3>
+                <ul>
+                    <li>Compress images before uploading (use TinyPNG or similar)</li>
+                    <li>Use WebP format for images when possible</li>
+                    <li>Minify CSS and JavaScript for production</li>
+                    <li>Enable caching on your server</li>
+                    <li>Use a CDN for static assets</li>
+                </ul>
+
+                <h3>Common Issues & Solutions</h3>
+
+                <h4>Images not loading</h4>
+                <p><strong>Solution:</strong> Check file paths are correct. Use relative paths like <code>../assets/images/photo.jpg</code></p>
+
+                <h4>Mobile menu not working</h4>
+                <p><strong>Solution:</strong> Ensure <code>main.js</code> is loaded before closing <code>&lt;/body&gt;</code> tag</p>
+
+                <h4>Filter buttons not working</h4>
+                <p><strong>Solution:</strong> Verify all blog cards have the <code>data-category</code> attribute</p>
+
+                <h4>Forms not submitting</h4>
+                <p><strong>Solution:</strong> Integrate a backend service (see Forms section)</p>
+
+                <h3>Additional Resources</h3>
+                <ul>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs - HTML</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">MDN Web Docs - CSS</a></li>
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">MDN Web Docs - JavaScript</a></li>
+                    <li><a href="https://web.dev/" target="_blank">web.dev - Best Practices</a></li>
+                    <li><a href="https://caniuse.com/" target="_blank">Can I Use - Browser Compatibility</a></li>
+                </ul>
+
+                <h3>Credits</h3>
+                <ul>
+                    <li>Icons: Emoji (native)</li>
+                    <li>Fonts: Google Fonts (Poppins, Playfair Display)</li>
+                    <li>Placeholder Images: Unsplash</li>
+                </ul>
+
+                <div class="alert alert-success">
+                    <strong>🎉 Thank You!</strong> We hope you enjoy using the WanderLux template. Happy building!
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="assets/js/docs.js"></script>
+</body>
+</html>

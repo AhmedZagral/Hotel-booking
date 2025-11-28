@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLux - Discover Your Next Adventure</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">WanderLux</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="services.html">Tours</a></li>
+                <li><a href="blog.html">Destinations</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Booking Widget -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80" alt="Tropical beach paradise" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Discover Your Dream Destination</h1>
+            <p class="hero-subtitle">Unforgettable experiences await. Start your journey today.</p>
+            
+            <!-- Booking Widget -->
+            <div class="booking-widget">
+                <div class="booking-tabs">
+                    <button class="tab-btn active" data-tab="hotels">Hotels</button>
+                    <button class="tab-btn" data-tab="flights">Flights</button>
+                    <button class="tab-btn" data-tab="tours">Tours</button>
+                </div>
+                
+                <div class="tab-content active" id="hotels">
+                    <form class="booking-form">
+                        <div class="form-group">
+                            <label>Destination</label>
+                            <input type="text" placeholder="Where are you going?" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Check-in</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Check-out</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Guests</label>
+                            <select required>
+                                <option>1 Guest</option>
+                                <option>2 Guests</option>
+                                <option>3 Guests</option>
+                                <option>4+ Guests</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary">Search Hotels</button>
+                    </form>
+                </div>
+                
+                <div class="tab-content" id="flights">
+                    <form class="booking-form">
+                        <div class="form-group">
+                            <label>From</label>
+                            <input type="text" placeholder="Departure city" required>
+                        </div>
+                        <div class="form-group">
+                            <label>To</label>
+                            <input type="text" placeholder="Arrival city" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Departure</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Passengers</label>
+                            <select required>
+                                <option>1 Passenger</option>
+                                <option>2 Passengers</option>
+                                <option>3 Passengers</option>
+                                <option>4+ Passengers</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary">Search Flights</button>
+                    </form>
+                </div>
+                
+                <div class="tab-content" id="tours">
+                    <form class="booking-form">
+                        <div class="form-group">
+                            <label>Tour Type</label>
+                            <select required>
+                                <option>Beach Getaway</option>
+                                <option>Mountain Adventure</option>
+                                <option>City Explorer</option>
+                                <option>Cultural Experience</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Start Date</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Duration</label>
+                            <select required>
+                                <option>3-5 Days</option>
+                                <option>1 Week</option>
+                                <option>2 Weeks</option>
+                                <option>1 Month+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Travelers</label>
+                            <select required>
+                                <option>1 Traveler</option>
+                                <option>2 Travelers</option>
+                                <option>3 Travelers</option>
+                                <option>4+ Travelers</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary">Find Tours</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Destinations -->
+    <section class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Top Destinations</h2>
+                <p>Explore the world's most breathtaking locations</p>
+            </div>
+            
+            <div class="destination-grid">
+                <div class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&q=80" alt="Paris France Eiffel Tower">
+                        <span class="destination-badge">Popular</span>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Paris, France</h3>
+                        <p class="destination-desc">City of lights and romance</p>
+                        <div class="destination-meta">
+                            <span class="rating">⭐ 4.9</span>
+                            <span class="price">From $899</span>
+                        </div>
+                        <a href="blog-single.html" class="btn-secondary">Explore</a>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali Indonesia tropical beach">
+                        <span class="destination-badge trending">Trending</span>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Bali, Indonesia</h3>
+                        <p class="destination-desc">Tropical paradise beaches</p>
+                        <div class="destination-meta">
+                            <span class="rating">⭐ 4.8</span>
+                            <span class="price">From $699</span>
+                        </div>
+                        <a href="blog-single.html" class="btn-secondary">Explore</a>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513581166391-887a96ddeafd?w=600&q=80" alt="Santorini Greece white buildings">
+                        <span class="destination-badge">Best Deal</span>
+                    </div>
+                    <div class="destination-info">
+                        <h3>Santorini, Greece</h3>
+                        <p class="destination-desc">Iconic white-washed villages</p>
+                        <div class="destination-meta">
+                            <span class="rating">⭐ 5.0</span>
+                            <span class="price">From $1,199</span>
+                        </div>
+                        <a href="blog-single.html" class="btn-secondary">Explore</a>
+                    </div>
+                </div>
+                
+                <div class="destination-card">
+                    <div class="destination-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Swiss Alps mountain landscape">
+                    </div>
+                    <div class="destination-info">
+                        <h3>Swiss Alps</h3>
+                        <p class="destination-desc">Majestic mountain adventures</p>
+                        <div class="destination-meta">
+                            <span class="rating">⭐ 4.9</span>
+                            <span class="price">From $1,499</span>
+                        </div>
+                        <a href="blog-single.html" class="btn-secondary">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exclusive Deals -->
+    <section class="deals">
+        <div class="container">
+            <div class="section-header">
+                <h2>Exclusive Deals</h2>
+                <p>Limited time offers you don't want to miss</p>
+            </div>
+            
+            <div class="deals-grid">
+                <div class="deal-card">
+                    <div class="deal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1520483691742-bada60a1edd6?w=800&q=80" alt="Maldives luxury resort">
+                        <div class="deal-badge">
+                            <span class="discount">40% OFF</span>
+                        </div>
+                    </div>
+                    <div class="deal-content">
+                        <span class="deal-tag">Luxury Resort</span>
+                        <h3>Maldives Paradise Package</h3>
+                        <p>7 nights at 5-star resort with all meals included</p>
+                        <div class="deal-price">
+                            <span class="old-price">$3,999</span>
+                            <span class="new-price">$2,399</span>
+                        </div>
+                        <div class="deal-urgency">
+                            <span class="urgency-icon">🔥</span>
+                            <span>Only 3 spots left!</span>
+                        </div>
+                        <a href="contact.html" class="btn-primary">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="deal-card">
+                    <div class="deal-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1524850011238-e3d235c7d4c9?w=800&q=80" alt="Tokyo Japan city skyline">
+                        <div class="deal-badge">
+                            <span class="discount">30% OFF</span>
+                        </div>
+                    </div>
+                    <div class="deal-content">
+                        <span class="deal-tag">City Tour</span>
+                        <h3>Tokyo Cultural Experience</h3>
+                        <p>5-day guided tour with accommodation and transport</p>
+                        <div class="deal-price">
+                            <span class="old-price">$1,799</span>
+                            <span class="new-price">$1,259</span>
+                        </div>
+                        <div class="deal-urgency">
+                            <span class="urgency-icon">⏰</span>
+                            <span>Ends in 2 days</span>
+                        </div>
+                        <a href="contact.html" class="btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Travelers Say</h2>
+                <p>Real experiences from real adventurers</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Absolutely incredible experience! The team at WanderLux made our honeymoon in Santorini unforgettable. Every detail was perfect."</p>
+                    <div class="reviewer">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span>Santorini, Greece</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Best travel agency we've ever worked with. Professional, responsive, and they found us deals we couldn't find anywhere else."</p>
+                    <div class="reviewer">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <span>Bali, Indonesia</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The Swiss Alps tour exceeded all expectations. Stunning views, great accommodations, and wonderful guides. Highly recommended!"</p>
+                    <div class="reviewer">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma Williams">
+                        <div>
+                            <h4>Emma Williams</h4>
+                            <span>Swiss Alps</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Adventure?</h2>
+                <p>Let our travel experts create your perfect itinerary</p>
+                <a href="contact.html" class="btn-cta">Schedule Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>WanderLux</h3>
+                    <p>Your trusted partner for unforgettable travel experiences around the globe.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">📺</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Tour Packages</a></li>
+                        <li><a href="blog.html">Destinations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#privacy-policy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="contact.html">Help Center</a></li>
+                        <li><a href="contact.html">Booking Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>📧 info@wanderlux.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📍 123 Travel Street, Adventure City</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 WanderLux. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

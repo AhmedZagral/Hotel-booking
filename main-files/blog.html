@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - WanderLux</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✈️</span>
+                <span class="logo-text">WanderLux</span>
+            </a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Tours</a></li>
+                <li><a href="blog.html" class="active">Destinations</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn-nav">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920&q=80" alt="World travel destinations">
+            <div class="page-header-overlay"></div>
+        </div>
+        <div class="container">
+            <h1>Explore Destinations</h1>
+            <p>Find your next adventure</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-wrapper">
+                <h3>Filter by Type:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="beach">Beach</button>
+                    <button class="filter-btn" data-filter="mountain">Mountain</button>
+                    <button class="filter-btn" data-filter="city">City</button>
+                    <button class="filter-btn" data-filter="adventure">Adventure</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid" id="destinationsGrid">
+                <article class="blog-card" data-category="beach">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800&q=80" alt="Maldives beach resort">
+                        <span class="blog-category">Beach</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Maldives: Paradise on Earth</h3>
+                        <p class="blog-meta">📅 Nov 20, 2025 • 5 min read</p>
+                        <p>Discover why the Maldives remains one of the world's most sought-after beach destinations with its crystal-clear waters and luxury overwater villas.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-category="city">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="Paris cityscape">
+                        <span class="blog-category">City</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>48 Hours in Paris</h3>
+                        <p class="blog-meta">📅 Nov 18, 2025 • 6 min read</p>
+                        <p>Make the most of a weekend in the City of Light with our curated guide to Paris's must-see attractions, hidden gems, and best dining spots.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-category="mountain">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Swiss Alps mountains">
+                        <span class="blog-category">Mountain</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Hiking the Swiss Alps</h3>
+                        <p class="blog-meta">📅 Nov 15, 2025 • 7 min read</p>
+                        <p>Experience breathtaking alpine scenery with our comprehensive guide to the best hiking trails, mountain villages, and scenic train routes in Switzerland.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-category="city">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80" alt="Tokyo street at night">
+                        <span class="blog-category">City</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Tokyo: Where Tradition Meets Future</h3>
+                        <p class="blog-meta">📅 Nov 12, 2025 • 8 min read</p>
+                        <p>Navigate Japan's vibrant capital from ancient temples to neon-lit districts. Your ultimate guide to experiencing Tokyo's unique blend of old and new.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-category="beach">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80" alt="Bali beach sunset">
+                        <span class="blog-category">Beach</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Bali's Hidden Beach Gems</h3>
+                        <p class="blog-meta">📅 Nov 10, 2025 • 5 min read</p>
+                        <p>Escape the crowds and discover Bali's secret beaches, secluded coves, and pristine coastlines away from the tourist hotspots.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-category="adventure">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1523287562758-66c7fc58967f?w=800&q=80" alt="Iceland landscape">
+                        <span class="blog-category">Adventure</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Iceland's Ring Road Adventure</h3>
+                        <p class="blog-meta">📅 Nov 8, 2025 • 9 min read</p>
+                        <p>Embark on Iceland's legendary Ring Road journey through waterfalls, glaciers, volcanic landscapes, and the mesmerizing Northern Lights.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-category="beach">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=800&q=80" alt="Santorini sunset">
+                        <span class="blog-category">Beach</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Santorini: Greek Island Dream</h3>
+                        <p class="blog-meta">📅 Nov 5, 2025 • 6 min read</p>
+                        <p>Explore the iconic white-washed villages, stunning sunsets, and ancient ruins that make Santorini one of Greece's most romantic destinations.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-category="adventure">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?w=800&q=80" alt="New Zealand landscape">
+                        <span class="blog-category">Adventure</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>New Zealand Adventure Guide</h3>
+                        <p class="blog-meta">📅 Nov 3, 2025 • 10 min read</p>
+                        <p>From bungee jumping to glacier hiking, discover why New Zealand is the ultimate playground for adventure seekers and nature lovers.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-category="mountain">
+                    <div class="blog-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Himalayan mountains">
+                        <span class="blog-category">Mountain</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Trekking the Himalayas</h3>
+                        <p class="blog-meta">📅 Nov 1, 2025 • 8 min read</p>
+                        <p>Prepare for the adventure of a lifetime with our complete guide to Himalayan trekking, from beginner trails to challenging expeditions.</p>
+                        <a href="blog-single.html" class="btn-text">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Adventure?</h2>
+                <p>Let our travel experts create your perfect itinerary</p>
+                <a href="contact.html" class="btn-cta">Schedule Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>WanderLux</h3>
+                    <p>Your trusted partner for unforgettable travel experiences around the globe.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">📺</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Tour Packages</a></li>
+                        <li><a href="blog.html">Destinations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#privacy-policy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="contact.html">Help Center</a></li>
+                        <li><a href="contact.html">Booking Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li>📧 info@wanderlux.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📍 123 Travel Street, Adventure City</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 WanderLux. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

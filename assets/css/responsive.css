@@ -1,0 +1,230 @@
+/* ===========================
+   Tablet Styles
+   =========================== */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 42px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header h2 {
+        font-size: 36px;
+    }
+
+    .deals-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-vision {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-single .container {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-sidebar {
+        position: static;
+        margin-top: 60px;
+    }
+
+    .page-header h1 {
+        font-size: 40px;
+    }
+
+    .package-content h3 {
+        font-size: 20px;
+    }
+
+    .blog-single-header h1 {
+        font-size: 40px;
+    }
+}
+
+/* ===========================
+   Mobile Styles
+   =========================== */
+@media (max-width: 768px) {
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: var(--white);
+        width: 100%;
+        text-align: center;
+        transition: left 0.3s ease;
+        box-shadow: var(--shadow);
+        padding: 30px 0;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+
+    .booking-widget {
+        padding: 20px;
+    }
+
+    .booking-tabs {
+        flex-direction: column;
+    }
+
+    .tab-btn {
+        padding: 12px;
+    }
+
+    .section-header h2 {
+        font-size: 28px;
+    }
+
+    .section-header p {
+        font-size: 16px;
+    }
+
+    .destination-grid,
+    .packages-grid,
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-grid,
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-content h2 {
+        font-size: 32px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header {
+        height: 300px;
+    }
+
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+    .page-header p {
+        font-size: 16px;
+    }
+
+    .about-intro h2 {
+        font-size: 28px;
+    }
+
+    .mission-vision,
+    .values-grid,
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .blog-single-header {
+        height: 400px;
+    }
+
+    .blog-single-header h1 {
+        font-size: 28px;
+    }
+
+    .content-section h2 {
+        font-size: 26px;
+    }
+
+    .practical-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .package-features {
+        grid-template-columns: 1fr;
+    }
+
+    .deal-card {
+        flex-direction: column;
+    }
+
+    .package-footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .package-footer .btn-secondary {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 26px;
+    }
+
+    .logo-text {
+        font-size: 20px;
+    }
+
+    .booking-widget {
+        padding: 15px;
+    }
+
+    .cta-content h2 {
+        font-size: 26px;
+    }
+
+    .section-header h2 {
+        font-size: 24px;
+    }
+
+    .deal-price {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .new-price {
+        font-size: 28px;
+    }
+}
